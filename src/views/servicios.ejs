@@ -1,0 +1,36 @@
+<%- include('templates/header.ejs') %>
+
+    <div class="imagenFondo servicios"></div>
+
+    <main>
+        <h1 class="colorWhite">
+            <%= titulo %>
+        </h1>
+
+        <section>
+            <h2 class="colorWhite">Estos son nuestros servicios al usuario</h2>
+
+            <div class="flexContainer mt5rem">
+                <% if (servicios && servicios.length>0) { %>
+                    <% servicios.forEach(servicio=> { %>
+
+                        <article class="colorWhite">
+                            <h3>
+                                <%= servicio.nombre %>
+                            </h3>
+                            <p>
+
+                                <%= servicio.descripcion %>
+                            </p>
+                        </article>
+
+                        <% }) %>
+                            <% } else { %>
+                                <p>Lo sentimos, no hay servicios</p>
+                                <% } %>
+            </div>
+        </section>
+    </main>
+
+
+    <%- include('templates/footer.ejs') %>

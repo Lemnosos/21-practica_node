@@ -1,0 +1,39 @@
+<%- include('templates/header.ejs') %>
+
+    <div class="imagenFondo warframe"></div>
+
+    <main>
+
+        <section>
+
+            <% if (warframes && warframes.length>0) { %>
+
+                <% warframes.forEach(({name,description,category,imageName})=> { %>
+
+                    <article class="framesContainer">
+                        <div>
+                            <img src="https://cdn.warframestat.us/img/<%= imageName %>" alt="Imagen de <%= name %>">
+                        </div>
+
+                        <div>
+                            <h3>
+                                <%= name %>
+                            </h3>
+                            <p>
+                                <%= description %>
+                            </p>
+                            <p>
+                                <%= category %>
+                            </p>
+                        </div>
+                    </article>
+
+                    <% }) %>
+
+                        <% } %>
+
+        </section>
+    </main>
+
+
+    <%- include('templates/footer.ejs') %>

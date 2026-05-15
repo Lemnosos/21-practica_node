@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.imagenFondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    z-index: -1;
+}
+
+.warframe {
+    background-image: url("../assets/warframe_1920x1080.jpg");
+    opacity: 33%;
+}
+
+.candado {
+    background-image: url("../assets/candado.webp");
+    opacity: 33%;
+}
+
+.servicios {
+    background-image: url("../assets/servicios-1920x1080.jpg");
+    opacity: 33%;
+}
+
+.home {
+    background-image: url("../assets/home-1920x1080.webp");
+    opacity: 33%;
+}
+
+.flexContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* alinea verticalmente */
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.framesContainer img {
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
+
+.framesContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* alinea verticalmente */
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.navFlex {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav {
+    background-color: green;
+    color: red;
+    height: 2rem;
+}
+
+footer {
+    margin-top: 1rem;
+    background-color: black;
+    color: white;
+}
+
+.h1Candado {
+    text-decoration: solid;
+}
+
+.colorWhite {
+    color: white
+}
+
+.mt5rem {
+    margin-top: 5rem;
+}
